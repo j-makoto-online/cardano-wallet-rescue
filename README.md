@@ -35,7 +35,7 @@ A Cardano transaction succeeds or fails as a whole, so there is no moment when A
 ## Install
 
 ```
-git clone https://github.com/<owner>/cardano-wallet-rescue.git
+git clone https://github.com/j-makoto-online/cardano-wallet-rescue.git
 cd cardano-wallet-rescue
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt

@@ -35,7 +35,7 @@ Cardanoのトランザクションは、全部成功するか全部失敗する�
 ## インストール
 
 ```
-git clone https://github.com/<owner>/cardano-wallet-rescue.git
+git clone https://github.com/j-makoto-online/cardano-wallet-rescue.git
 cd cardano-wallet-rescue
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
