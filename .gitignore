@@ -1,0 +1,8 @@
+# secrets and signed transactions - never commit
+fee_wallet.txt
+*.cbor.hex
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
